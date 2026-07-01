@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0414/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 無明羅剎集
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T16/T16n0720.xml
+    old_id: T16n0720
+hash: sha256:a0b46e1a40d56fcac6766142c566a2d9be9ac53ffa86b294d8acad0564c9ce56

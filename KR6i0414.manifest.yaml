@@ -1,0 +1,84 @@
+canonical_identifier: bkk:krp/KR6i0414/v1
+canonical_location: https://kanripo.org/bkk/KR6i0414/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 無明羅剎集
+  identifiers:
+    alt_id:
+    - T16n0720
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T16/T16n0720.xml
+    old_id: T16n0720
+  edition:
+    short: bkk
+editions:
+- short: 宮
+  label: 宮
+  source_xml_id: wit2
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit3
+- short: 明
+  label: 明
+  source_xml_id: wit4
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 磧-CB
+  label: 磧-CB
+  source_xml_id: wit6
+- short: 麗-CB
+  label: 麗-CB
+  source_xml_id: wit5
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0414_000.yaml, hash: 'sha256:a0b46e1a40d56fcac6766142c566a2d9be9ac53ffa86b294d8acad0564c9ce56'}
+  - {seq: 1, filename: KR6i0414_001.yaml, hash: 'sha256:ae41990536f0e82ced80849eaf088094d108aec389a8a53db2b90480f1bc408d'}
+  - {seq: 2, filename: KR6i0414_002.yaml, hash: 'sha256:2dca51e44846fc69b779ed394346e886e078fd15a1f6b6605beab2c4b67013de'}
+  - {seq: 3, filename: KR6i0414_003.yaml, hash: 'sha256:960647d37d8134bbd61e479d70b1dfba66b5309ecc81c54da0f778dfa3a7708c'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6i0414_001.markers.yaml, hash: 'sha256:bc200757561c84467e4aab774a33d5b32cb7388ee24baf5464afbb37bf929032'}
+  - {seq: 2, role: markers, filename: assets/KR6i0414_002.markers.yaml, hash: 'sha256:dfabf614f4e3d55a40af561a501137838370c3b7b16fe9767fd56addd424de9b'}
+  - {seq: 3, role: markers, filename: assets/KR6i0414_003.markers.yaml, hash: 'sha256:6d9d0a465b6eceb63869b70ecf76a49fe3de7529b73e29164b7704be4f149719'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0414_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 3802
+  label: 無明羅剎集卷上或為一卷、或為二卷，今此三卷
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0414_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 3516
+  label: 無明羅剎集卷中
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0414_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 3403
+  label: 無明羅剎集卷下集或作經
+  type: juan
+  level: 1
+hash: sha256:3a492e5fd11620a312af8fe496aa40ba8d90f48345925c16a3ab4c24e746a152
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
