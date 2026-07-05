@@ -40,13 +40,14 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0414_000.yaml, hash: 'sha256:a0b46e1a40d56fcac6766142c566a2d9be9ac53ffa86b294d8acad0564c9ce56'}
-  - {seq: 1, filename: KR6i0414_001.yaml, hash: 'sha256:ae41990536f0e82ced80849eaf088094d108aec389a8a53db2b90480f1bc408d'}
-  - {seq: 2, filename: KR6i0414_002.yaml, hash: 'sha256:2dca51e44846fc69b779ed394346e886e078fd15a1f6b6605beab2c4b67013de'}
-  - {seq: 3, filename: KR6i0414_003.yaml, hash: 'sha256:960647d37d8134bbd61e479d70b1dfba66b5309ecc81c54da0f778dfa3a7708c'}
+  - {seq: 1, filename: KR6i0414_001.yaml, hash: 'sha256:a6d8c2b12b62dac5979a08998fe7f2c8dbb155f1b17e1ca80dbab0c7bb52d198'}
+  - {seq: 2, filename: KR6i0414_002.yaml, hash: 'sha256:4bc6fa067ffdb542a3433e479dc56bd9c1cc9b57e138cd23cf0fae4ef131266a'}
+  - {seq: 3, filename: KR6i0414_003.yaml, hash: 'sha256:b47be74b70a4d742944792fb83a75ab9df6e239d62f26fd45a0b91e9001e2185'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0414_001.markers.yaml, hash: 'sha256:bc200757561c84467e4aab774a33d5b32cb7388ee24baf5464afbb37bf929032'}
-  - {seq: 2, role: markers, filename: assets/KR6i0414_002.markers.yaml, hash: 'sha256:dfabf614f4e3d55a40af561a501137838370c3b7b16fe9767fd56addd424de9b'}
-  - {seq: 3, role: markers, filename: assets/KR6i0414_003.markers.yaml, hash: 'sha256:6d9d0a465b6eceb63869b70ecf76a49fe3de7529b73e29164b7704be4f149719'}
+  - {seq: 0, role: markers, filename: assets/KR6i0414_000.markers.yaml, hash: 'sha256:d958ad3106fc85e332209bed5ab9e45b9ea78bf8589f69c6726c976ca719545a'}
+  - {seq: 1, role: markers, filename: assets/KR6i0414_001.markers.yaml, hash: 'sha256:efe2f39e1198f62c13b577f333953b1de83295af47f418f88e0494838eec44e2'}
+  - {seq: 2, role: markers, filename: assets/KR6i0414_002.markers.yaml, hash: 'sha256:b0ed804a9c00d631870552623955f34018cf4135b5a05b3ecca7f0d037dace55'}
+  - {seq: 3, role: markers, filename: assets/KR6i0414_003.markers.yaml, hash: 'sha256:97582bc15410a04aa5e99c52ac064976610cd10573b3cd2eb21e41c6323400ee'}
 table_of_contents:
 - ref:
     seq: 1
@@ -78,7 +79,4 @@ table_of_contents:
   label: 無明羅剎集卷下集或作經
   type: juan
   level: 1
-hash: sha256:3a492e5fd11620a312af8fe496aa40ba8d90f48345925c16a3ab4c24e746a152
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:b6c9efc3bdea860d924019cde74182b0d672f393686e8340d0bf869b3eea2faa
